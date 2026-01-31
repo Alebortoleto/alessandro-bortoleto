@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Alessandro Bortoleto Rodrigues — Consultoria & Portfólio</title>
-  <meta name="description" content="Consultor em Marketing Político e Comunicação Estratégica. Planejamento, posicionamento, copywriting, conteúdo e treinamento de equipes. Fale comigo." />
+  <meta name="description" content="Consultor em Marketing Político e Comunicação Estratégica. Planejamento, posicionamento, copywriting, conteúdo e treinamento de equipes. Redes que administro." />
 
   <style>
     :root{
@@ -268,7 +268,8 @@
       align-items:center;
       justify-content:center;
       background: rgba(255,255,255,.14);
-      font-size:14px;
+      font-size:12px;
+      font-weight:900;
       flex:0 0 auto;
     }
     .social-link span{
@@ -288,6 +289,7 @@
       box-shadow: var(--shadow);
       overflow:hidden;
     }
+
     .hero{
       padding:24px 22px 20px;
       background:
@@ -330,6 +332,7 @@
       flex-direction:column;
       gap:16px;
     }
+
     .section-title{
       color:var(--navy);
       font-weight:900;
@@ -338,6 +341,7 @@
       text-transform:uppercase;
       margin:0 0 8px;
     }
+
     .card{
       background:var(--light);
       border-radius:var(--radius);
@@ -349,6 +353,7 @@
       grid-template-columns: 1fr 1fr;
       gap:12px;
     }
+
     .service{
       background:var(--white);
       border:1px solid rgba(0,0,0,.06);
@@ -429,6 +434,34 @@
       font-size:13.3px;
     }
 
+    /* CV blocks */
+    .cv-block{
+      background:var(--white);
+      border:1px solid rgba(0,0,0,.06);
+      border-radius:14px;
+      padding:12px;
+    }
+
+    .edu{
+      margin:0;
+      padding-left:0;
+      list-style:none;
+      display:flex;
+      flex-direction:column;
+      gap:8px;
+    }
+    .edu li{ font-size:13.5px; }
+    .edu b{ font-weight:950; }
+
+    .grid-2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:8px 18px;
+      padding-left:18px;
+      margin:0;
+    }
+    .grid-2 li{ font-size:12.8px; margin:0; }
+
     .footer{
       padding:14px 22px 18px;
       border-top:1px solid rgba(0,0,0,.06);
@@ -464,6 +497,7 @@
       .sidebar{ position:relative; top:auto; }
       .grid{ grid-template-columns: 1fr; }
       .kpis{ grid-template-columns: 1fr; }
+      .grid-2{ grid-template-columns:1fr; }
     }
 
     @media print{
@@ -471,6 +505,7 @@
       body{ background:white; }
       .wrap{ width:100%; margin:0; }
       .main, .sidebar{ box-shadow:none; }
+      a{ color:inherit; text-decoration:none; border:0; }
     }
   </style>
 </head>
@@ -488,6 +523,7 @@
       <div class="top-actions">
         <a class="btn primary" href="https://wa.me/5513991753601?text=Ol%C3%A1%2C%20Alessandro!%20Quero%20falar%20sobre%20consultoria%20em%20marketing%20pol%C3%ADtico." target="_blank" rel="noreferrer">💬 WhatsApp</a>
         <a class="btn" href="mailto:alebortoleto@gmail.com?subject=Contato%20-%20Consultoria%20em%20Marketing%20Pol%C3%ADtico">✉ E-mail</a>
+        <a class="btn" href="#redes">🔗 Redes</a>
         <a class="btn gold" href="#cv">⬇ Ver CV</a>
       </div>
     </div>
@@ -760,7 +796,7 @@
             <div style="height:12px;"></div>
 
             <p class="section-title" style="margin:0 0 8px; letter-spacing:.12em;">Experiência</p>
-            <div style="background:var(--white); border:1px solid rgba(0,0,0,.06); border-radius:14px; padding:12px;">
+            <div class="cv-block">
               <p style="margin:0 0 4px; color:var(--navy); font-weight:950;">
                 Consultor em Marketing Político e Comunicação Estratégica – Autônomo (PJ)
               </p>
@@ -769,6 +805,45 @@
                 <li style="margin:6px 0; font-size:13.3px;">Atuação como consultor fixo de quatro clientes, incluindo um vereador eleito, desde a fase de pré-campanha.</li>
                 <li style="margin:6px 0; font-size:13.3px;">Construção de imagem e posicionamento; elaboração de conteúdo digital e institucional; redação estratégica e copywriting.</li>
                 <li style="margin:6px 0; font-size:13.3px;">Planejamento de campanhas, gestão de redes sociais, treinamento de equipes e relacionamento com o público.</li>
+              </ul>
+            </div>
+
+            <div style="height:12px;"></div>
+
+            <p class="section-title" style="margin:0 0 8px; letter-spacing:.12em;">Formação Acadêmica</p>
+            <div class="cv-block">
+              <ul class="edu">
+                <li><b>MBA em Marketing Político – Universidade de São Paulo (USP)</b> — Em andamento</li>
+                <li>Especialização em Sistemas de Gestão Integrados – Centro Universitário SENAC — 2018</li>
+                <li>Especialização em Gerenciamento da Qualidade – Universidade Bandeirante — 2010</li>
+                <li>Bacharelado em Desenho Industrial – FADIM Mauá — 2008</li>
+              </ul>
+            </div>
+
+            <div style="height:12px;"></div>
+
+            <p class="section-title" style="margin:0 0 8px; letter-spacing:.12em;">Extensões e Certificações</p>
+            <div class="cv-block">
+              <ul class="grid-2">
+                <li>Balanced Scorecard – FGV</li>
+                <li>Marketing Analytics para Geração de Insights – FGV</li>
+                <li>Gerenciamento do Escopo de Projetos – FGV</li>
+                <li>Comunicação Institucional – FGV</li>
+                <li>Introdução à Inteligência Artificial – FGV</li>
+                <li>Design Gráfico – Fundação Bradesco</li>
+                <li>Illustrator – collabdesign</li>
+                <li>Fundamentos do Marketing – FGV</li>
+                <li>Marketing Digital para Empreendedores</li>
+                <li>Marketing de Conteúdo</li>
+                <li>Neuromarketing</li>
+                <li>Atendimento ao Cliente</li>
+                <li>Design de Produto Circular – USP</li>
+                <li>Gestão Empresarial</li>
+                <li>Gestão da Qualidade</li>
+                <li>Gestão de Pessoas</li>
+                <li>Ferramentas de Gerenciamento</li>
+                <li>Gestão em Normas ISO</li>
+                <li>Ética: Conceito e Aplicação</li>
               </ul>
             </div>
 
@@ -803,3 +878,5 @@
 
 </body>
 </html>
+
+
